@@ -3,9 +3,9 @@
   "main": "expo-router/entry",
   "version": "1.0.0",
   "scripts": {
-    "start": "bunx rork start -p hmoy91f7drhwc3gq901uq --tunnel",
-    "start-web": "bunx rork start -p hmoy91f7drhwc3gq901uq --web --tunnel",
-    "start-web-dev": "DEBUG=expo* bunx rork start -p hmoy91f7drhwc3gq901uq --web --tunnel",
+    "start": "bunx rork start -p z8ce6qi0m8g5c32ekgpuo --tunnel",
+    "start-web": "bunx rork start -p z8ce6qi0m8g5c32ekgpuo --web --tunnel",
+    "start-web-dev": "DEBUG=expo* bunx rork start -p z8ce6qi0m8g5c32ekgpuo --web --tunnel",
     "lint": "expo lint"
   },
   "dependencies": {
@@ -16,9 +16,7 @@
     "@stardazed/streams-text-encoding": "^1.0.2",
     "@tanstack/react-query": "^5.83.0",
     "@ungap/structured-clone": "^1.3.0",
-    "ajv": "^8.17.1",
-    "expo": "^53.0.20",
-    "expo-av": "~15.1.7",
+    "expo": "^53.0.4",
     "expo-blur": "~14.1.4",
     "expo-constants": "~17.1.4",
     "expo-font": "~13.3.0",
@@ -34,7 +32,7 @@
     "expo-symbols": "~0.4.4",
     "expo-system-ui": "~5.0.6",
     "expo-web-browser": "^14.2.0",
-    "lucide-react-native": "^0.542.0",
+    "lucide-react-native": "^0.475.0",
     "nativewind": "^4.1.23",
     "react": "19.0.0",
     "react-dom": "19.0.0",

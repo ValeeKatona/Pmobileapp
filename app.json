@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "DJ Portfolio App",
-    "slug": "dj-portfolio-app",
+    "name": "DJ PortfolioApp",
+    "slug": "dj-portfolioapp",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -15,25 +15,14 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "app.rork.dj-portfolio-app",
-      "infoPlist": {
-        "UIBackgroundModes": [
-          "audio"
-        ],
-        "NSMicrophoneUsageDescription": "Allow $(PRODUCT_NAME) to access your microphone"
-      }
+      "bundleIdentifier": "app.rork.dj-portfolioapp"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "package": "app.rork.dj-portfolio-app",
-      "permissions": [
-        "RECORD_AUDIO",
-        "android.permission.RECORD_AUDIO",
-        "android.permission.MODIFY_AUDIO_SETTINGS"
-      ]
+      "package": "app.rork.dj-portfolioapp"
     },
     "web": {
       "favicon": "./assets/images/favicon.png"
@@ -44,24 +33,10 @@
         {
           "origin": "https://rork.com/"
         }
-      ],
-      [
-        "expo-av",
-        {
-          "microphonePermission": "Allow $(PRODUCT_NAME) to access your microphone"
-        }
       ]
     ],
     "experiments": {
       "typedRoutes": true
-    },
-    "extra": {
-      "router": {
-        "origin": "https://rork.com/"
-      },
-      "eas": {
-        "projectId": "a5d488b9-9aba-4030-a7c4-2e6952922054"
-      }
     }
   }
 }
